@@ -15,7 +15,7 @@ Haunted House is a 3D stealth game where the player must explore a haunted house
 ## Build Information
 The project includes a WebGL build in the `Web Builds` folder.
 
-**Published Game Link:** [Insert your published game URL here]
+**Published Game Link:** https://play.unity.com/en/games/e233042a-6fe4-4c95-b307-41ff8fa728d5/haunted-house
 
 ## Repository
 https://github.com/ZahraMahdi32/Haunted-House
